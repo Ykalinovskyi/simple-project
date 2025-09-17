@@ -2,16 +2,39 @@
     background-color: #EBEBEB;
     padding-top: 90px;
     padding-bottom: 90px;
+
+    @include tablet {
+        padding: 60px 0;
+    }
 }
 
 .preview__row {
     display: flex;
     justify-content: space-between;
     align-items: center;
+
+    @include tablet {
+        align-items: flex-start;
+    }
+
+    @include mobile {
+        flex-direction: column;
+    }
 }
 
 .preview__wrapper {
     padding-top: 90px;
+
+    @include tablet {
+        padding-top: 40px;
+    }
+}
+
+.preview__img {
+    @include tablet {
+        width: 330px;
+        height: 256px;
+    }
 }
 
 .preview__title {
@@ -20,6 +43,21 @@
     line-height: 1;
     color: #666;
     margin-bottom: 20px;
+
+    @include tablet {
+        font-size: 30px;
+    }
+
+    @include mobile {
+        font-size: 24px;
+        margin-bottom: 14px;
+    }
+}
+
+.preview__info {
+    @include tablet {
+        width: 330px;
+    }
 }
 
 .preview__info p {
@@ -27,6 +65,10 @@
     font-size: 18px;
     line-height: 1.7;
     color: #85859b;
+
+    @include mobile {
+        font-size: 16px;
+    }
 }
 
 .preview__info p + p {
