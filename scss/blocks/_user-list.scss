@@ -1,0 +1,30 @@
+.user-list {
+    display: flex;
+    align-items: center;
+    column-gap: 33px;
+}
+
+.user-list__login,
+.user-list__search {
+    flex-shrink: 0;
+    &:focus {
+        outline: none;
+        background-color: #dad9fb;
+    }
+}
+
+.user-list__login svg,
+.user-list__search svg {
+    transition: all 0.3s  ease;
+    cursor: pointer;
+    stroke: $main-color;
+    
+    &:hover {
+        stroke: #7875fe; 
+    }
+
+    &:active {
+        stroke: #4946b4; 
+    }
+}
+

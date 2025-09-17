@@ -1,0 +1,30 @@
+.search {
+    display: flex;
+    align-items: center;
+    position: relative;
+
+    display: none;
+}
+
+.search__input {
+    color: $main-color;
+    font-size: 20px;
+    
+    width: 224px;
+    padding-right: 30px;
+    border-bottom: 1px solid #d1d1e5;
+    
+    &::placeholder {
+        color: #d1d1e5;
+    }
+}
+
+.search__btn {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}

@@ -1,0 +1,27 @@
+.sketch {
+    padding-top: 90px;
+}
+.sketch__row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.sketch__info {
+    width: 350px;
+    p {
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 1.7;
+        color: #85859b;
+        margin-bottom: 30px;
+    }
+}
+
+.sketch__title {
+    margin-bottom: 8px;
+    
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 1;
+    color: #666;
+}

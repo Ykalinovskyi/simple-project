@@ -1,0 +1,34 @@
+.main-footer {
+    
+}
+
+.background-row {
+    background-color: #4c5866;
+    padding: 29px 0;
+    &--light {
+        background-color: #ffffff;
+        padding-bottom: 29px;
+        
+        .main-footer__row {
+            justify-content: center;
+        }
+
+    }
+}
+
+.main-footer__row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.main-footer__socials {
+
+}
+
+.main-footer__copyright {
+    font-weight: 400;
+    font-size: 13px;
+    text-transform: uppercase;
+    color: #4c5866;
+}

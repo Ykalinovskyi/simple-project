@@ -1,0 +1,39 @@
+.hero {
+    padding: 60px 0 0;
+}
+
+.hero__row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hero__info {
+    width: 445px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+}
+
+.hero__img-wrapper {
+    width: 540px;
+    height: 560px;
+    background-image: url("./../../img/hero/hero-bg.png");
+    @include mediaBG() {
+        background-image: url("./../../img/hero/hero-bg@2x.png");
+    }
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: right bottom;
+}
+.hero__title {
+    font-weight: 400;
+    font-size: 60px;
+    line-height: 1;
+    color: $main-color;
+}
+.hero__text {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #85859b;
+}

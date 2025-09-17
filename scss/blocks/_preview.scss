@@ -1,0 +1,34 @@
+.preview {
+    background-color: #EBEBEB;
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+.preview__row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.preview__wrapper {
+    padding-top: 90px;
+}
+
+.preview__title {
+    font-weight: 400;
+    font-size: 40px; 
+    line-height: 1;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.preview__info p {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #85859b;
+}
+
+.preview__info p + p {
+    margin-top: 1em;
+}

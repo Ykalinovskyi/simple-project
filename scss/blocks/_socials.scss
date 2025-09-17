@@ -1,0 +1,35 @@
+.socials {
+    display: flex;
+    align-items: center;
+    column-gap: 30px;
+}
+
+.socials__item {
+
+}
+
+.socials__link {
+
+    svg {
+        fill: #ffffff;
+    }
+
+    &:hover svg {
+        fill: #dad9fb;
+    }
+    
+    &:focus {
+        outline: 2px solid #7875fe;
+        border-radius: 2px;
+        svg { 
+            fill: #ffffff;
+        }
+    }
+    &:active{
+        outline: none;
+        svg {
+            fill: #7875fe;
+        }
+        
+    }
+}

@@ -1,0 +1,20 @@
+.main-header {
+    padding: 28px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.main-header__row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-header__nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-nav__list {
+    margin-left: 60px;
+}

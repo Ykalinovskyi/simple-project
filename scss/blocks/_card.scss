@@ -1,0 +1,27 @@
+.card {
+    display: flex;
+    align-items: center;
+    column-gap: 30px;
+
+    width: 350px;
+    padding-top: 19px;
+    border-top: 1px solid #C0C0C0;
+
+}
+.card__img {
+
+}
+.card__info {
+    b {
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 1.5;
+        color: #666;
+    }
+    p {
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 1.5;
+        color: #85859b;
+    }
+}

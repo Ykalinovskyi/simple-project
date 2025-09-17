@@ -1,0 +1,30 @@
+.site-list {
+    display: flex;
+    align-items: center;
+    column-gap: 60px;
+}
+.site-list__item {
+
+}
+.site-list__item--active {
+
+}
+.site-list__link {
+    font-size: 20px;
+    color: $main-color;
+
+    transition: color 0.3s ease;
+
+    &:hover {
+        color: #7875fe;
+    }
+
+    &:focus {
+        color: $main-color;
+        background-color: #dad9fb;
+        outline: none;
+    }
+    &:active {
+        color: #4946b4;
+    }
+}
