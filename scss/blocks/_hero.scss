@@ -1,17 +1,29 @@
 .hero {
     padding: 60px 0 0;
+
+    @include mobile {
+        padding: 49px 0;
+    }
 }
 
 .hero__row {
     display: flex;
     align-items: center;
     justify-content: space-between;
+
+    @include tablet {
+        align-items: flex-start;
+    }
 }
 .hero__info {
     width: 445px;
     display: flex;
     flex-direction: column;
     row-gap: 30px;
+
+    @include mobile {
+        row-gap: 15px;
+    }
 }
 
 .hero__img-wrapper {
@@ -24,16 +36,41 @@
     background-repeat: no-repeat;
     background-size: contain;
     background-position: right bottom;
+
+    @include tablet {
+        width: 270px;
+        background-image: url('./../../img/hero/hero-bg-tablet.png');
+        @include mediaBG () {
+            background-image: url('./../../img/hero/hero-bg-tablet@2x.png');
+        }
+        background-position: top right;
+    }
+
+    @include mobile {
+        display: none;
+    }
 }
 .hero__title {
     font-weight: 400;
     font-size: 60px;
     line-height: 1;
     color: $main-color;
+
+    @include tablet {
+        font-size: 50px;
+    }
+
+    @include mobile {
+        font-size: 30px;
+    }
 }
 .hero__text {
     font-weight: 400;
     font-size: 18px;
     line-height: 1.5;
     color: #85859b;
+
+    @include mobile {
+        font-size: 14px;
+    }
 }
