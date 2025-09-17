@@ -4,6 +4,17 @@
     column-gap: 30px;
 
     align-items: stretch;
+
+    @include tablet {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 30px;
+        row-gap: 60px;
+    }
+
+    @include mobile {
+        grid-template-columns: 1fr;
+    }
 }
 .product-card__item {
     display: flex;
@@ -19,6 +30,10 @@
     font-weight: 400;
     font-size: 30px;
     color: #666;
+
+    @include mobile {
+        font-size: 24px;
+    }
 }
 .product-card__count {
     display: inline-block;
@@ -35,6 +50,10 @@
     font-size: 18px;
     line-height: 1.7;
     color: #85859b;
+
+    @include mobile {
+        font-size: 16px;
+    }
 }
 
 .product-card__link {

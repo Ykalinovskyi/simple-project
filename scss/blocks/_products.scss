@@ -1,5 +1,13 @@
 .products {
     padding: 90px 0;
+
+    @include tablet {
+        padding: 60px 0;
+    }
+
+    @include mobile {
+        padding: 40px;
+    }
 }
 
 .products__row {
