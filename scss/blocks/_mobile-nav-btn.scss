@@ -1,5 +1,11 @@
 .mobile-nav-btn {
     display: none;
+
+    @include mobile {
+        display: block;
+        grid-area: burger;
+        justify-self: flex-start;
+    }
 }
 .mobile-nav-btn__img {
 }

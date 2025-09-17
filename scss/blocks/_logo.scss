@@ -1,6 +1,17 @@
 .logo {
     width: 140px;
     height: 22px;
+
+    flex-basis: 140px;
+    flex-shrink: 0;
+
+    @include tablet {
+        grid-area: logo;
+    }
+    @include mobile {
+        grid-column: 1/-1;
+        justify-self: center;
+    }
 }
 .logo--footer {
 }

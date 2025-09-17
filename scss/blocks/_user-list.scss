@@ -2,6 +2,13 @@
     display: flex;
     align-items: center;
     column-gap: 33px;
+    flex-basis: 100px;
+
+    margin-left: auto;
+
+    @include tablet {
+        grid-area: user-menu;
+    }
 }
 
 .user-list__login,

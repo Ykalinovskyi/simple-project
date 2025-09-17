@@ -4,10 +4,14 @@
 	margin: 0 auto;
 
 	@include tablet {
-		width: 768px;
+		width: 720px;
 	}
 
 	@include mobile {
+		width: 390px;
+	}
+
+	@media (max-width: 390px) {
 		width: 360px;
 	}
 }

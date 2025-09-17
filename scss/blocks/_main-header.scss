@@ -1,20 +1,70 @@
 .main-header {
     padding: 28px 0;
     border-bottom: 1px solid #ddd;
+    position: relative;
+
+    @include tablet {
+        padding: 20px 0;
+        &::before {
+            content: " ";
+            display: block;
+            width: 100%;
+            height: 1px;
+            background-color: #dddddd;
+
+            position: absolute;
+            top: 50%;
+            left: 0;
+
+            z-index: 99;
+
+            @include mobile {
+                top: 45%;
+            }
+        }
+    }
+
+    @include mobile {
+        padding-top: 11px;
+        padding-bottom: 11px;
+    }
+
 }
 
 .main-header__row {
     display: flex;
-    justify-content: space-between;
+    //justify-content: space-between;
     align-items: center;
+
+    @include tablet {
+        display: grid;
+        grid-template-columns:1fr 1fr;
+        grid-template-areas: 
+            "logo user-menu"
+            "site-menu site-menu";
+        row-gap: 20px;
+    }
+
+    @include mobile {
+        grid-template-areas: 
+                "logo logo"
+                "burger user-menu";
+    }
 }
 
 .main-header__nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-}
 
-.main-nav__list {
-    margin-left: 60px;
+    flex-basis: 830px;
+    grid-area: site-menu;
+
+    @include tablet {
+        margin-top: 5px;
+    }
+
+    @include mobile {
+        display: none;
+    }
 }
