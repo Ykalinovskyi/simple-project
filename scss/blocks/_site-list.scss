@@ -9,13 +9,15 @@
 
         column-gap: 111px;
     }
-}
-.site-list__item {
+
+    @include mobile {
+        flex-direction: column;
+        row-gap: 50px;
+        justify-content: center;
+    }
 
 }
-.site-list__item--active {
 
-}
 .site-list__link {
     font-size: 20px;
     color: $main-color;
