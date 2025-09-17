@@ -685,7 +685,7 @@ legend {
 }
 @media (max-width: 768px) {
   .products {
-    padding: 40px;
+    padding: 40px 0;
   }
 }
 
@@ -731,8 +731,6 @@ legend {
 
 .product-card__img {
   margin-bottom: 20px;
-  -ms-flex-item-align: start;
-      align-self: flex-start;
 }
 
 .product-card__title {
@@ -803,6 +801,16 @@ legend {
   padding: 90px 0;
   background-color: #EBEBEB;
 }
+@media (max-width: 1139px) {
+  .brends {
+    padding: 60px 0;
+  }
+}
+@media (max-width: 768px) {
+  .brends {
+    padding: 40px 0;
+  }
+}
 
 .bredns__list {
   display: -webkit-box;
@@ -815,6 +823,18 @@ legend {
       -ms-flex-pack: justify;
           justify-content: space-between;
 }
+@media (max-width: 890px) {
+  .bredns__list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
+@media (max-width: 800px) {
+  .bredns__list {
+    grid-template-columns: 1fr;
+  }
+}
 
 .brends__item {
   border: 1px solid #c4c4c4;
@@ -824,9 +844,30 @@ legend {
       align-content: center;
   text-align: center;
 }
+@media (max-width: 1139px) {
+  .brends__item {
+    width: 150px;
+    height: 80px;
+    padding: 15px;
+  }
+}
+@media (max-width: 890px) {
+  .brends__item {
+    width: 240px;
+    height: 147px;
+    justify-self: center;
+  }
+}
 
 .sketch {
   padding-top: 90px;
+  position: relative;
+  padding-bottom: 114px;
+}
+@media (max-width: 1139px) {
+  .sketch {
+    padding: 60px 0;
+  }
 }
 
 .sketch__row {
@@ -836,6 +877,14 @@ legend {
   -webkit-box-pack: justify;
       -ms-flex-pack: justify;
           justify-content: space-between;
+}
+@media (max-width: 768px) {
+  .sketch__row {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
 }
 
 .sketch__info {
@@ -848,6 +897,23 @@ legend {
   color: #85859b;
   margin-bottom: 30px;
 }
+@media (max-width: 768px) {
+  .sketch__info p {
+    font-size: 16px;
+  }
+}
+@media (max-width: 1139px) {
+  .sketch__info {
+    width: 330px;
+  }
+}
+@media (max-width: 768px) {
+  .sketch__info {
+    -webkit-box-ordinal-group: 3;
+        -ms-flex-order: 2;
+            order: 2;
+  }
+}
 
 .sketch__title {
   margin-bottom: 8px;
@@ -855,6 +921,30 @@ legend {
   font-size: 40px;
   line-height: 1;
   color: #666;
+}
+@media (max-width: 1139px) {
+  .sketch__title {
+    font-size: 30px;
+  }
+}
+@media (max-width: 768px) {
+  .sketch__title {
+    font-size: 24px;
+  }
+}
+
+.sketch__img-wrap {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+@media (max-width: 768px) {
+  .sketch__img-wrap {
+    position: relative;
+    -webkit-box-ordinal-group: 2;
+        -ms-flex-order: 1;
+            order: 1;
+  }
 }
 
 .socials {

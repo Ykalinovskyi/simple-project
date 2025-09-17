@@ -1,12 +1,29 @@
 .brends {
     padding: 90px 0;
     background-color: #EBEBEB;
+    @include tablet {
+        padding: 60px 0; 
+    }
+
+    @include mobile {
+        padding: 40px 0;
+    }
 }
 
 .bredns__list {
     display: flex;
     align-items: stretch;
     justify-content: space-between;
+
+    @media(max-width: 890px) {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    @media (max-width: 800px) {
+        grid-template-columns: 1fr;
+    }
 }
 
 .brends__item {
@@ -15,4 +32,16 @@
     height: 135px;
     align-content: center;
     text-align: center;
+
+    @include tablet {
+        width: 150px;
+        height: 80px;
+        padding: 15px;
+    }
+
+    @media (max-width: 890px) {
+        width: 240px;
+        height: 147px;
+        justify-self: center;
+    }
 }

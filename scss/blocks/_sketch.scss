@@ -1,9 +1,19 @@
 .sketch {
     padding-top: 90px;
+    position: relative;
+    padding-bottom: 114px;
+
+    @include tablet {
+        padding: 60px 0;
+    }
 }
 .sketch__row {
     display: flex;
     justify-content: space-between;
+    
+    @include mobile {
+        flex-direction: column;
+    }
 }
 
 .sketch__info {
@@ -14,6 +24,18 @@
         line-height: 1.7;
         color: #85859b;
         margin-bottom: 30px;
+
+        @include mobile {
+            font-size: 16px;
+        }
+    }
+
+    @include tablet {
+        width: 330px;
+    }
+
+    @include mobile {
+        order: 2;
     }
 }
 
@@ -24,4 +46,24 @@
     font-size: 40px;
     line-height: 1;
     color: #666;
+
+    @include tablet {
+        font-size: 30px;
+    }
+
+    @include mobile {
+        font-size: 24px;
+    }
+}
+
+.sketch__img-wrap {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+
+    @include mobile {
+        position: relative;
+
+        order: 1;
+    }
 }
